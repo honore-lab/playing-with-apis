@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Nutrition Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🥗 Smart Nutrition Finder</h1>
+
+  
+  <div class="search-box">
+    <input type="text" id="query" placeholder="Search meals (e.g. high protein)">
+    
+    <select id="diet">
+      <option value="">All Diets</option>
+      <option value="vegan">Vegan</option>
+      <option value="keto">Keto</option>
+      <option value="vegetarian">Vegetarian</option>
+    </select>
+
+    <input type="number" id="calories" placeholder="Max Calories">
+
+    <button onclick="searchRecipes()">Search</button>
+  </div>
+
+ 
+  <div id="results"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
